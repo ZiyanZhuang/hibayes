@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.2](https://github.com/UKGovernmentBEIS/hibayes/compare/v1.0.1...v1.0.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* **config:** reject unknown and mistyped config keys ([#117](https://github.com/UKGovernmentBEIS/hibayes/issues/117)) ([553790b](https://github.com/UKGovernmentBEIS/hibayes/commit/553790b9e189779d68a3c943ba59a407f13ee58c))
+* **process:** preserve float dtype when standardising integer features ([#119](https://github.com/UKGovernmentBEIS/hibayes/issues/119)) ([3bb6b7d](https://github.com/UKGovernmentBEIS/hibayes/commit/3bb6b7dbf538b5584136e367642f21831ebb2d51))
+
 ## [1.0.1](https://github.com/UKGovernmentBEIS/hibayes/compare/v1.0.0...v1.0.1) (2026-12-01)
 
 
